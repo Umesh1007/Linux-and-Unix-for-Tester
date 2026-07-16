@@ -1,0 +1,28 @@
+//Linux Basics
+//LTS - Long term stable
+// Root -
+//uname = name 
+//uname -a = name with full information
+//clear = clear
+//pwd = present working directory/ current which folder
+/*/ls = listing
+//ls -a = hidden list of files
+//mkdir = new folder
+//*cd = change directory
+//touch filename.txt = create new file
+//*cat fileName.txt = open that file
+//vi,vim,nano = add somthing into the file ---> i = insert
+//cat,less,more = open the file
+//*tail = View the end of a file and checks logs
+//head = View the start of a file
+//touch = create an empty file
+//rm, rm -rf = remove files or directories
+//mv = move or rename files or directories
+//cp = copy files or directories
+//find = Find files or directories
+//grep = search/for a pattern in files
+// * = all
+//chmod = change mode / permission
+//chown = cahnge file owner and group
+//kill = Terminate processes
+//*uname - Print system information
